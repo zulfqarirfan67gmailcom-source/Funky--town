@@ -1,0 +1,6 @@
+{
+  "name": "1ps",
+  "description": "1ps is a real-world interactive 3D globe and 2D map where you can explore Earth in satellite, street, terrain, and night views and search any place worldwide.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

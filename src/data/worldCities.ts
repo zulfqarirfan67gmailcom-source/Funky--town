@@ -1,0 +1,62 @@
+import { WorldCityLabel } from '../types/map';
+
+export const WORLD_CITIES: WorldCityLabel[] = [
+  // Pakistan cities (always sharp and prominent)
+  { id: 'islamabad', nameEn: 'Islamabad', nameUr: 'اسلام آباد', lat: 33.6844, lng: 73.0479, tier: 1 },
+  { id: 'karachi', nameEn: 'Karachi', nameUr: 'کراچی', lat: 24.8607, lng: 67.0011, tier: 1 },
+  { id: 'lahore', nameEn: 'Lahore', nameUr: 'لاہور', lat: 31.5204, lng: 74.3587, tier: 1 },
+  { id: 'faisalabad', nameEn: 'Faisalabad', nameUr: 'فیصل آباد', lat: 31.4504, lng: 73.135, tier: 2 },
+  { id: 'multan', nameEn: 'Multan', nameUr: 'ملتان', lat: 30.1575, lng: 71.5249, tier: 2 },
+  { id: 'peshawar', nameEn: 'Peshawar', nameUr: 'پشاور', lat: 34.0151, lng: 71.5249, tier: 2 },
+  { id: 'quetta', nameEn: 'Quetta', nameUr: 'کوئٹہ', lat: 30.1798, lng: 66.975, tier: 2 },
+  { id: 'rawalpindi', nameEn: 'Rawalpindi', nameUr: 'راولپنڈی', lat: 33.5651, lng: 73.0169, tier: 2 },
+  { id: 'sialkot', nameEn: 'Sialkot', nameUr: 'سیالکوٹ', lat: 32.4945, lng: 74.5229, tier: 2 },
+  { id: 'gujranwala', nameEn: 'Gujranwala', nameUr: 'گوجرانوالہ', lat: 32.1877, lng: 74.1945, tier: 2 },
+  { id: 'hyderabad', nameEn: 'Hyderabad', nameUr: 'حیدرآباد', lat: 25.396, lng: 68.3578, tier: 2 },
+  { id: 'gilgit', nameEn: 'Gilgit', nameUr: 'گلگت', lat: 35.9208, lng: 74.308, tier: 2 },
+  { id: 'skardu', nameEn: 'Skardu', nameUr: 'سکردو', lat: 35.2971, lng: 75.6333, tier: 2 },
+  { id: 'gwadar', nameEn: 'Gwadar', nameUr: 'گوادر', lat: 25.1264, lng: 62.3225, tier: 2 },
+  { id: 'muzaffarabad', nameEn: 'Muzaffarabad', nameUr: 'مظفرآباد', lat: 34.37, lng: 73.4711, tier: 2 },
+
+  // Middle East & Asia
+  { id: 'makkah', nameEn: 'Makkah', nameUr: 'مکہ مکرمہ', lat: 21.4225, lng: 39.8262, tier: 1 },
+  { id: 'madinah', nameEn: 'Madinah', nameUr: 'مدینہ منورہ', lat: 24.4672, lng: 39.6111, tier: 2 },
+  { id: 'riyadh', nameEn: 'Riyadh', nameUr: 'ریاض', lat: 24.7136, lng: 46.6753, tier: 1 },
+  { id: 'dubai', nameEn: 'Dubai', nameUr: 'دبئی', lat: 25.2048, lng: 55.2708, tier: 1 },
+  { id: 'doha', nameEn: 'Doha', nameUr: 'دوحہ', lat: 25.2854, lng: 51.531, tier: 2 },
+  { id: 'muscat', nameEn: 'Muscat', nameUr: 'مسقط', lat: 23.588, lng: 58.3829, tier: 2 },
+  { id: 'kabul', nameEn: 'Kabul', nameUr: 'کابل', lat: 34.5553, lng: 69.2075, tier: 2 },
+  { id: 'tehran', nameEn: 'Tehran', nameUr: 'تہران', lat: 35.6892, lng: 51.389, tier: 1 },
+  { id: 'delhi', nameEn: 'New Delhi', nameUr: 'نئی دہلی', lat: 28.6139, lng: 77.209, tier: 1 },
+  { id: 'mumbai', nameEn: 'Mumbai', nameUr: 'ممبئی', lat: 19.076, lng: 72.8777, tier: 1 },
+  { id: 'dhaka', nameEn: 'Dhaka', nameUr: 'ڈھاکہ', lat: 23.8103, lng: 90.4125, tier: 1 },
+  { id: 'beijing', nameEn: 'Beijing', nameUr: 'بیجنگ', lat: 39.9042, lng: 116.4074, tier: 1 },
+  { id: 'shanghai', nameEn: 'Shanghai', nameUr: 'شنگھائی', lat: 31.2304, lng: 121.4737, tier: 2 },
+  { id: 'tokyo', nameEn: 'Tokyo', nameUr: 'ٹوکیو', lat: 35.6762, lng: 139.6503, tier: 1 },
+  { id: 'seoul', nameEn: 'Seoul', nameUr: 'سیئول', lat: 37.5665, lng: 126.978, tier: 2 },
+  { id: 'bangkok', nameEn: 'Bangkok', nameUr: 'بینکاک', lat: 13.7563, lng: 100.5018, tier: 2 },
+  { id: 'singapore', nameEn: 'Singapore', nameUr: 'سنگاپور', lat: 1.3521, lng: 103.8198, tier: 1 },
+  { id: 'kualalumpur', nameEn: 'Kuala Lumpur', nameUr: 'کوالالمپور', lat: 3.139, lng: 101.6869, tier: 2 },
+  { id: 'jakarta', nameEn: 'Jakarta', nameUr: 'جکارتہ', lat: -6.2088, lng: 106.8456, tier: 1 },
+  { id: 'sydney', nameEn: 'Sydney', nameUr: 'سڈنی', lat: -33.8688, lng: 151.2093, tier: 1 },
+
+  // Europe & Africa
+  { id: 'istanbul', nameEn: 'Istanbul', nameUr: 'استنبول', lat: 41.0082, lng: 28.9784, tier: 1 },
+  { id: 'moscow', nameEn: 'Moscow', nameUr: 'ماسکو', lat: 55.7558, lng: 37.6173, tier: 1 },
+  { id: 'cairo', nameEn: 'Cairo', nameUr: 'قاہرہ', lat: 30.0444, lng: 31.2357, tier: 1 },
+  { id: 'nairobi', nameEn: 'Nairobi', nameUr: 'نیروبی', lat: -1.2921, lng: 36.8219, tier: 2 },
+  { id: 'capetown', nameEn: 'Cape Town', nameUr: 'کیپ ٹاؤن', lat: -33.9249, lng: 18.4241, tier: 1 },
+  { id: 'london', nameEn: 'London', nameUr: 'لندن', lat: 51.5074, lng: -0.1278, tier: 1 },
+  { id: 'paris', nameEn: 'Paris', nameUr: 'پیرس', lat: 48.8566, lng: 2.3522, tier: 1 },
+  { id: 'rome', nameEn: 'Rome', nameUr: 'روم', lat: 41.9028, lng: 12.4964, tier: 2 },
+  { id: 'madrid', nameEn: 'Madrid', nameUr: 'میڈرڈ', lat: 40.4168, lng: -3.7038, tier: 2 },
+  { id: 'berlin', nameEn: 'Berlin', nameUr: 'برلن', lat: 52.52, lng: 13.405, tier: 2 },
+
+  // Americas
+  { id: 'newyork', nameEn: 'New York', nameUr: 'نیویارک', lat: 40.7128, lng: -74.006, tier: 1 },
+  { id: 'toronto', nameEn: 'Toronto', nameUr: 'ٹورنٹو', lat: 43.6532, lng: -79.3832, tier: 2 },
+  { id: 'losangeles', nameEn: 'Los Angeles', nameUr: 'لاس اینجلس', lat: 34.0522, lng: -118.2437, tier: 1 },
+  { id: 'mexico', nameEn: 'Mexico City', nameUr: 'میکسیکو سٹی', lat: 19.4326, lng: -99.1332, tier: 2 },
+  { id: 'saopaulo', nameEn: 'São Paulo', nameUr: 'ساؤ پالو', lat: -23.5505, lng: -46.6333, tier: 1 },
+  { id: 'buenosaires', nameEn: 'Buenos Aires', nameUr: 'بیونس آئرس', lat: -34.6037, lng: -58.3816, tier: 2 },
+];
